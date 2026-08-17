@@ -11,3 +11,13 @@ body { margin: 0; min-width: 320px; min-height: 100vh; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
 .app-shell { min-height: 100vh; padding: 2rem; }
+
+.app-shell { width: min(1180px, 100%); margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+.app-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 2rem; margin-bottom: 1.5rem; }
+.app-header h1 { margin: .2rem 0 .35rem; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.04em; }
+.eyebrow { margin: 0; color: #5b6475; text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; }
+.header-copy { margin: 0; color: #5b6475; max-width: 620px; }
+.operator-chip { display: inline-flex; gap: .6rem; align-items: center; padding: .45rem .7rem; background: #fff; border: 1px solid #dfe3eb; border-radius: 999px; white-space: nowrap; }
+.operator-avatar { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: #1f2937; color: #fff; font-size: .75rem; font-weight: 700; }
+.workspace { background: #fff; border: 1px solid #dfe3eb; border-radius: 18px; box-shadow: 0 16px 48px rgb(25 36 56 / 8%); overflow: hidden; }
+@media (max-width: 680px) { .app-header { flex-direction: column; } }

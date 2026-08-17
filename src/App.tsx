@@ -1,8 +1,12 @@
+import { AppHeader } from './components/AppHeader'
+
 export function App() {
   return (
     <main className="app-shell">
-      <h1>OpsBoard</h1>
-      <p>Operations queue is starting up.</p>
+      <AppHeader />
+      <section className="workspace" aria-label="Incident workspace">
+        <p>Queue controls are loading.</p>
+      </section>
     </main>
   )
 }
