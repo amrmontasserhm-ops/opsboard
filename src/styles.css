@@ -75,3 +75,7 @@ tbody tr[data-selected] { background: #f4f7ff; }
 .queue-summary strong { color: #253047; }
 .queue-command-row { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #edf0f4; }
 .queue-command-row .queue-status { border-bottom: 0; flex: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}

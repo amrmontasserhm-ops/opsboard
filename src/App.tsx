@@ -41,7 +41,7 @@ export function App() {
   return (
     <main className="app-shell">
       <AppHeader />
-      <section className="workspace" aria-label="Incident workspace">
+      <section className="workspace" aria-label="Incident workspace" aria-busy={isLoading}>
         <FilterBar filters={filters} onChange={setFilters} onReset={resetFilters} />
         <div className="queue-command-row">
           <QueueStatus isLoading={isLoading} error={error} count={items.length} />
