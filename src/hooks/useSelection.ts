@@ -15,7 +15,10 @@ export function useSelection() {
   const toggleMany = useCallback((ids: string[], selected: boolean) => {
     setSelectedIds((current) => {
       const next = new Set(current)
-      for (const id of ids) selected ? next.add(id) : next.delete(id)
+      for (const id of ids) {
+        if (selected) next.add(id)
+        else next.delete(id)
+      }
       return next
     })
   }, [])
