@@ -56,3 +56,14 @@ tbody tr[data-selected] { background: #f4f7ff; }
 .queue-status { min-height: 44px; display: flex; align-items: center; gap: .55rem; padding: .65rem 1.15rem; color: #697386; font-size: .83rem; border-bottom: 1px solid #edf0f4; }
 .spinner { width: 15px; height: 15px; border: 2px solid #c7d2e8; border-top-color: #285fdc; border-radius: 50%; animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
+.drawer-backdrop { position: fixed; inset: 0; z-index: 10; display: flex; justify-content: flex-end; background: rgb(17 24 39 / 35%); }
+.details-drawer { width: min(440px, 92vw); height: 100%; overflow-y: auto; background: #fff; box-shadow: -12px 0 40px rgb(17 24 39 / 18%); }
+.drawer-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 1.35rem; border-bottom: 1px solid #e7eaf0; }
+.drawer-header h2 { margin: .2rem 0 0; font-size: 1.35rem; }
+.drawer-content { padding: 1.35rem; }
+.details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 0 0 1.5rem; }
+.details-grid div { display: grid; gap: .3rem; }
+.details-grid dt { color: #7a8393; font-size: .76rem; font-weight: 700; text-transform: uppercase; }
+.details-grid dd { margin: 0; color: #263045; }
+.drawer-content h3 { margin-bottom: .45rem; }
+.drawer-content p { color: #566074; line-height: 1.6; }
