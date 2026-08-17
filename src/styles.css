@@ -73,3 +73,5 @@ tbody tr[data-selected] { background: #f4f7ff; }
 .secondary-button:disabled { opacity: .55; cursor: wait; }
 .queue-summary { display: flex; gap: 1.2rem; flex-wrap: wrap; padding: .75rem 1.15rem; color: #697386; font-size: .82rem; border-bottom: 1px solid #edf0f4; }
 .queue-summary strong { color: #253047; }
+.queue-command-row { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #edf0f4; }
+.queue-command-row .queue-status { border-bottom: 0; flex: 1; }
