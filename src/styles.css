@@ -53,3 +53,6 @@ tbody tr[data-selected] { background: #f4f7ff; }
 .empty-state p { margin: 0 0 1rem; }
 .empty-icon { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 14px; background: #eef3ff; color: #285fdc; font-size: 1.8rem; }
 .primary-button { border: 0; border-radius: 9px; padding: .65rem .9rem; background: #285fdc; color: #fff; font-weight: 750; }
+.queue-status { min-height: 44px; display: flex; align-items: center; gap: .55rem; padding: .65rem 1.15rem; color: #697386; font-size: .83rem; border-bottom: 1px solid #edf0f4; }
+.spinner { width: 15px; height: 15px; border: 2px solid #c7d2e8; border-top-color: #285fdc; border-radius: 50%; animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
